@@ -12,21 +12,21 @@
 `react-native link react-native-video-processing`
 
 
-**4.** 
+**3.** 
 * Make sure your Swift language is set to **4.2** (search for "Swift language version" in build settings) 
 
-**5.** 
+**4.** 
 * Click on your project.
 * Click on tab **Build Phases**. 
 * In "**Link Binary With Libraries**". Press on "**+**" and then "**Add another**". 
 * Add file project-folder/node_modules/react-native-video-processing/ios/GPUImage/framework/**GPUImage.xcodeproj**
 * Press plus again and add **GPUImage.framework**
 
-**6.** 
+**5.** 
 * Press on tab **General** on your project settings. 
 * Find **Embedded Binaries** and press "**+**". Add **GPUImage.framework**. 
 
-**7.** 
+**6.** 
 * Choose tab **Build Settings** and change **Build options** -> **Always Embed Swift Standard Libraries** to **Yes**
 * Right click you your project folder, **New File** -> **Swift File** -> Next
 * Make sure your target is chosen and click on create. When it asks if you want to **create a new bridging header**, choose **Yes**. 
@@ -36,7 +36,7 @@
 * Add the same frameworks to your projects Linked Binaries that RNVideoProcessing.xcodeproj has 
 
 
-**8.** Change Project -> Target -> General -> Deployment target to **12.2**.
+**7.** Change Project -> Target -> General -> Deployment target to **12.2**.
 
 
 ## Android

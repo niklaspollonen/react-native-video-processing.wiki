@@ -3,14 +3,13 @@
 **1.** 
 * Package version on npm is still 1.2, so use the Github version that is now 1.7.1 and install with:
 
-`yarn add niklaspollonen/react-native-video-processing`
-
+`yarn add niklaspollonen/react-native-video-processing` or
+`yarn add shahen94/react-native-video-processing`
 
 **2.** 
-* Link the library with react-native link:
+* Import files as in tutorial
 
-`react-native link react-native-video-processing`
-
+`https://www.youtube.com/watch?v=HRjgeT6NQJM&feature=youtu.be`
 
 **3.** 
 * Make sure your Swift language is set to **4.2** (search for "Swift language version" in build settings) 
@@ -22,16 +21,17 @@
 * Add file project-folder/node_modules/react-native-video-processing/ios/GPUImage/framework/**GPUImage.xcodeproj**
 * Press plus again and add **GPUImage.framework**
 * Press on tab **General** on your project settings. 
-* Find **Embedded Binaries** and press "**+**". Add **GPUImage.framework**. 
+* Find **Embedded Binaries** and press "**+**". Add **GPUImage.framework**.
+* If GPUImage is already there, make sure it is embedding the library 
 
-**5.** 
+**5.**  Not sure if this is needed
 * Choose tab **Build Settings** and change **Build options** -> **Always Embed Swift Standard Libraries** to **Yes**
 * Right click you your project folder, **New File** -> **Swift File** -> Next
 * Make sure your target is chosen and click on create. When it asks if you want to **create a new bridging header**, choose **Yes**. 
 
-**OR**
+**If original shahen94/react-native-video-processing was used, (SDASDAVAssetExportSession error)**
 
-* Add the same frameworks to your projects Linked Binaries that RNVideoProcessing.xcodeproj has 
+* Remove RNVideoTrimmer/SDAVAssetExportSession.h and RNVideoTrimmer/SDAVAssetExportSession.h
 
 
 **6.** Change Project -> Target -> General -> Deployment target to **12.2**.

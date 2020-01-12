@@ -29,7 +29,7 @@
 * Right click you your project folder, **New File** -> **Swift File** -> Next
 * Make sure your target is chosen and click on create. When it asks if you want to **create a new bridging header**, choose **Yes**. 
 
-**If original shahen94/react-native-video-processing was used, (SDASDAVAssetExportSession error)**
+**If original shahen94/react-native-video-processing was used, (SDAssetExportSession error)**
 
 * Remove RNVideoTrimmer/SDAVAssetExportSession.h and RNVideoTrimmer/SDAVAssetExportSession.h
 
